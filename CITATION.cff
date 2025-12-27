@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this software, please do not cite it as below. I don't care."
+authors:
+  - family-names: Hellings
+    given-names: Stephen
+    orcid: https://orcid.org/0009-0001-6826-4518
+title: "The Smallest of the Small: Combined LLM Fine-Tuning, Distillation, Quantization and QLoRA Techniques."
+license: "WTFPL"
+repository-code: "https://github.com/minipl3x/microdolphin"
+version: 0.1.0
+date-released: 2025-12-26
+
+references:
+  - type: article
+    title: "Automatic Instruction Evolving for Large Language Models"
+    authors:
+      - family-names: Zeng
+        given-names: Weihao
+      - family-names: Xu
+        given-names: Can
+      - family-names: Zhao
+        given-names: Yingxiu
+      - family-names: Lou
+        given-names: Jian-Guang
+      - family-names: Chen
+        given-names: Weizhu
+    year: 2024
+    url: "https://arxiv.org/abs/2406.00770"
+
+  - type: article
+    title: "WizardLM: Empowering large pre-trained language models to follow complex instructions"
+    authors:
+      - family-names: Xu
+        given-names: Can
+      - family-names: Sun
+        given-names: Qingfeng
+      - family-names: Zheng
+        given-names: Kai
+      - family-names: Geng
+        given-names: Xiubo
+      - family-names: Zhao
+        given-names: Pu
+      - family-names: Feng
+        given-names: Jiazhan
+      - family-names: Tao
+        given-names: Chongyang
+      - family-names: Lin
+        given-names: Qingwei
+      - family-names: Jiang
+        given-names: Daxin
+    year: 2023
+    url: "https://arxiv.org/abs/2304.12244"
